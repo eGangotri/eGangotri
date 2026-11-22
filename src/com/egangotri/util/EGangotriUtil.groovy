@@ -21,7 +21,7 @@ class EGangotriUtil {
 
     protected static final String ARCHIVE_LOGINS_PROPERTIES_FILE = EGANGOTRI_BASE_DIR + File.separator + "archiveLogins" + PROPERTIES
     protected static final String ARCHIVE_LOGINS_PROPERTIES_FILE2 = EGANGOTRI_BASE_DIR + File.separator + "archiveLogins2" + PROPERTIES
-    protected static final String ARCHIVE_LOGINS_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "archiveLogins2" + PROPERTIES
+    protected static final String ARCHIVE_LOGINS_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "archiveLogins3" + PROPERTIES
     static final List ARCHIVE_LOGINS_PROPERTIES_FILES = [ARCHIVE_LOGINS_PROPERTIES_FILE,
                                                          ARCHIVE_LOGINS_PROPERTIES_FILE2, ARCHIVE_LOGINS_PROPERTIES_FILE3]
 
@@ -29,13 +29,13 @@ class EGangotriUtil {
 
     protected static final String LOCAL_FOLDERS_PROPERTIES_FILE = EGANGOTRI_BASE_DIR + File.separator + "localFolders" + PROPERTIES
     protected static final String LOCAL_FOLDERS_PROPERTIES_FILE2 = EGANGOTRI_BASE_DIR + File.separator + "localFolders2" + PROPERTIES
-    protected static final String LOCAL_FOLDERS_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "localFolders2" + PROPERTIES
+    protected static final String LOCAL_FOLDERS_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "localFolders3" + PROPERTIES
     static final List LOCAL_FOLDERS_PROPERTIES_FILES = [LOCAL_FOLDERS_PROPERTIES_FILE,
                                                         LOCAL_FOLDERS_PROPERTIES_FILE2, LOCAL_FOLDERS_PROPERTIES_FILE3]
 
     protected static final String ARCHIVE_METADATA_PROPERTIES_FILE = EGANGOTRI_BASE_DIR + File.separator + "archiveMetadata" + PROPERTIES
     protected static final String ARCHIVE_METADATA_PROPERTIES_FILE2 = EGANGOTRI_BASE_DIR + File.separator + "archiveMetadata2" + PROPERTIES
-    protected static final String ARCHIVE_METADATA_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "archiveMetadata2" + PROPERTIES
+    protected static final String ARCHIVE_METADATA_PROPERTIES_FILE3 = EGANGOTRI_BASE_DIR + File.separator + "archiveMetadata3" + PROPERTIES
     static final List ARCHIVE_METADATA_PROPERTIES_FILES = [ARCHIVE_METADATA_PROPERTIES_FILE,
                                                            ARCHIVE_METADATA_PROPERTIES_FILE2, ARCHIVE_METADATA_PROPERTIES_FILE3]
 
