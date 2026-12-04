@@ -151,6 +151,13 @@ class BookTitles {
             'aalami'                 : 'Aalami Urdu Conf (Renzu Shah)',
             '_otro'                  : 'Otro',
             'shafi'                  : 'Shafi Shauq',
+            'dang\\central\\books'              : 'NSU-Dang-Central Library',
+            'dang\ratnanath'              : 'Ratnanath Temple, Dang',
+            'hf\\lucknow-museum'              : 'Lcuknow Museum (HF)',
+            '\\hf'              : 'Hindu Fund',
+            'sringeri\\sadhana'              : 'Sadhana Sadan',
+            'sringeri\\surat'              : 'Surat Giri Bangla',
+            'sufi\\jalal'              : 'Sufism',
     ]
 
     static void main(String[] args) {
